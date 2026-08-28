@@ -1,0 +1,9 @@
+# Terraform runtime and local configuration
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+
+# Operating-system metadata
+.DS_Store
