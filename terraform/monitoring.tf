@@ -115,7 +115,7 @@ resource "aws_budgets_budget" "monthly" {
 
   name         = "SecurePay-Monthly-PoC"
   budget_type  = "COST"
-  limit_amount = "15"
+  limit_amount = "1"
   limit_unit   = "USD"
   time_unit    = "MONTHLY"
 
