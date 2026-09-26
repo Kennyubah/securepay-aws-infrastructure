@@ -1,23 +1,14 @@
 data "aws_ami" "amazon_linux" {
 
-  most_recent = true
+  most_recent = false
 
   owners = ["amazon"]
 
   filter {
-    name   = "name"
-    values = ["al2023-ami-*-x86_64"]
+    name   = "image-id"
+    values = ["ami-0376d40264023a214"]
   }
 
-  filter {
-    name   = "architecture"
-    values = ["x86_64"]
-  }
-
-  filter {
-    name   = "virtualization-type"
-    values = ["hvm"]
-  }
 }
 
 resource "aws_instance" "securepay_app_server" {
