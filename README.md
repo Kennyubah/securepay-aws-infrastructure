@@ -107,16 +107,3 @@ Scope
 
 This repository represents the infrastructure implementation for an academic Proof of Concept. It does not implement the complete SecurePay financial transaction-processing application and should not be interpreted as a production PCI DSS-compliant payment platform.
 
-Technology
-Terraform
-Amazon Web Services (AWS)
-Amazon VPC
-Amazon EC2
-AWS IAM
-AWS KMS
-Amazon EBS
-Amazon CloudWatch
-Amazon SNS
-AWS CloudTrail
-Amazon S3
-AWS Budgets
